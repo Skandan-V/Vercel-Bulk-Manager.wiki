@@ -3,15 +3,13 @@
 ## Table of Contents
 
 1. [Getting Started](#getting-started)
-2. [Installation](#installation)
-3. [Configuration](#configuration)
-4. [Features](#features)
-5. [Usage Guide](#usage-guide)
-6. [API Integration](#api-integration)
-7. [Troubleshooting](#troubleshooting)
-8. [Advanced Features](#advanced-features)
-9. [Security](#security)
-10. [Contributing](#contributing)
+2. [Features](#features)
+3. [Usage Guide](#usage-guide)
+4. [API Integration](#api-integration)
+5. [Troubleshooting](#troubleshooting)
+6. [Advanced Features](#advanced-features)
+7. [Security](#security)
+8. [Contributing](#contributing)
 
 ---
 
@@ -420,12 +418,12 @@ Found a bug? [Open an issue](https://github.com/skandan-v/vercel-bulk-manager/is
 ### Developer
 **Skandan V**
 - GitHub: [@skandan-v](https://github.com/skandan-v)
-- Portfolio: [skandan.dev](https://hyperdyn.tech)
+- Portfolio: [skandan](https://hyperdyn.tech)
 - Twitter: [@SkandanV](https://twitter.com/@v_skandan)
 
 ### Company
 **Hyperdyn**
-- Website: [hyperdyn.com](https://hyperdyn.com)
+- Website: [hyperdyn](https://hyperdyn.tech)
 - Building powerful developer tools
 
 ### Open Source
@@ -441,7 +439,7 @@ MIT License - See [LICENSE](LICENSE) file for details.
 
 ## Support
 
-- 📧 Email: skandan@hyperdyn.com
+- 📧 Email: skandan@hyperdyn.tech
 - 🐛 Issues: [GitHub Issues](https://github.com/skandan-v/vercel-bulk-manager/issues)
 - 📖 Docs: This Wiki
 - 💬 Discussions: [GitHub Discussions](https://github.com/skandan-v/vercel-bulk-manager/discussions)
